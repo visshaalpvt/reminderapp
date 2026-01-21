@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Tamil Inspired Deep Maroon/Burgundy -->
+    <color name="primary">#8B1538</color>
+    <color name="primary_dark">#5C0F26</color>
+    <color name="primary_light">#B94662</color>
+    <color name="primary_variant">#6B1028</color>
+    
+    <!-- Secondary Colors - Gold/Saffron -->
+    <color name="secondary">#F4A300</color>
+    <color name="secondary_dark">#C68400</color>
+    <color name="secondary_light">#FFB933</color>
+    <color name="secondary_variant">#E89B00</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent">#FF6B35</color>
+    <color name="accent_dark">#CC4400</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#FFFBF5</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="background_dark">#1A1A1A</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F0EB</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_secondary">#1A1A1A</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#28A745</color>
+    <color name="warning">#FFC107</color>
+    <color name="error">#DC3545</color>
+    <color name="info">#17A2B8</color>
+    
+    <!-- Alert Screen Colors -->
+    <color name="alert_background">#8B1538</color>
+    <color name="alert_surface">#FFFFFF</color>
+    <color name="alert_text">#FFFFFF</color>
+    <color name="button_stop">#DC3545</color>
+    <color name="button_snooze">#F4A300</color>
+    
+    <!-- Reminder Item Colors -->
+    <color name="reminder_enabled">#8B1538</color>
+    <color name="reminder_disabled">#9E9E9E</color>
+    <color name="reminder_past">#BDBDBD</color>
+    
+    <!-- Divider -->
+    <color name="divider">#E0E0E0</color>
+    
+    <!-- Ripple -->
+    <color name="ripple">#208B1538</color>
+    
+    <!-- Launcher Icon Background -->
+    <color name="ic_launcher_background">#8B1538</color>
+</resources>

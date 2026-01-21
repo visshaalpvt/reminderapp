@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/alert_background"
+    tools:context=".ui.ReminderAlertActivity">
+
+    <!-- Alarm Icon with Animation -->
+    <ImageView
+        android:id="@+id/iconAlarm"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/ic_alarm_large"
+        android:contentDescription="@string/cd_alarm_icon"
+        android:layout_marginTop="80dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:tint="@color/secondary" />
+
+    <!-- Reminder Label -->
+    <TextView
+        android:id="@+id/labelReminder"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/reminder_alert"
+        android:textSize="24sp"
+        android:textColor="@color/alert_text"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/iconAlarm"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Time Display -->
+    <TextView
+        android:id="@+id/textTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="48sp"
+        android:textColor="@color/alert_text"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-light"
+        android:layout_marginTop="16dp"
+        tools:text="10:30"
+        app:layout_constraintTop_toBottomOf="@id/labelReminder"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Content Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardContent"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="32dp"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="@color/alert_surface"
+        app:layout_constraintTop_toBottomOf="@id/textTime"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/textTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="22sp"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                android:gravity="center"
+                tools:text="மருந்து எடுக்க வேண்டும்" />
+
+            <!-- Description -->
+            <TextView
+                android:id="@+id/textDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textSize="20sp"
+                android:textColor="@color/text_secondary"
+                android:gravity="center"
+                android:lineSpacingMultiplier="1.3"
+                android:textStyle="bold"
+                tools:text="காலை உணவுக்கு பிறகு ஒரு மாத்திரை எடுக்கவும்" />
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/divider"
+                android:layout_marginVertical="16dp" />
+
+            <!-- Tamil Spoken Message -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🗣️ பேசும் செய்தி:"
+                android:textSize="14sp"
+                android:textColor="@color/text_hint"
+                android:layout_gravity="start" />
+
+            <TextView
+                android:id="@+id/textTamilMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textSize="15sp"
+                android:textColor="@color/primary"
+                android:fontStyle="italic"
+                android:lineSpacingMultiplier="1.4"
+                android:background="@drawable/tamil_message_background"
+                android:padding="12dp"
+                tools:text="வணக்கம்! உங்களுக்கு ஒரு முக்கியமான நினைவூட்டல் உள்ளது. மருந்து எடுக்க வேண்டும். காலை உணவுக்கு பிறகு ஒரு மாத்திரை எடுக்கவும்." />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Buttons Container -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginBottom="48dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Taken/Stop Button -->
+        <Button
+            android:id="@+id/buttonStop"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:text="@string/btn_taken"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            style="@style/Widget.TamilReminder.Button.Stop" />
+
+        <!-- Emergency Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonEmergency"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/one_tap_emergency_title"
+            android:textSize="18sp"
+            android:textColor="@color/white"
+            app:backgroundTint="#D32F2F"
+            app:icon="@android:drawable/ic_menu_call"
+            app:iconGravity="textStart"
+            app:cornerRadius="16dp"
+            style="@style/Widget.Material3.Button" />
+            
+        <!-- Snooze Button (Hidden by default in most cases) -->
+        <Button
+            android:id="@+id/buttonSnooze"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/snooze"
+            android:visibility="gone"
+            style="@style/Widget.TamilReminder.Button.Snooze" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

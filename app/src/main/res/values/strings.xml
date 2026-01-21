@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">தமிழ் AI நினைவூட்டல்</string>
+    <string name="app_name_english">Tamil AI Voice Reminder</string>
+    
+    <!-- Main Screen -->
+    <string name="add_reminder">நினைவூட்டல் சேர்</string>
+    <string name="edit_reminder">நினைவூட்டலைத் திருத்து</string>
+    <string name="no_reminders">நினைவூட்டல்கள் இல்லை</string>
+    <string name="no_reminders_subtitle">புதிய நினைவூட்டலைச் சேர்க்க + ஐ அழுத்தவும்</string>
+    
+    <!-- Add/Edit Screen -->
+    <string name="title_hint">தலைப்பு</string>
+    <string name="description_hint">விவரம்</string>
+    <string name="user_name_hint">உங்கள் பெயர் (விரும்பினால்)</string>
+    <string name="select_date">தேதி தேர்வு</string>
+    <string name="select_time">நேரம் தேர்வு</string>
+    <string name="remind_before">எவ்வளவு முன்பு நினைவூட்ட வேண்டும்</string>
+    <string name="repeat">மீண்டும் செய்</string>
+    <string name="save">சேமி</string>
+    <string name="cancel">ரத்து</string>
+    <string name="delete">நீக்கு</string>
+    
+    <!-- Alert Screen -->
+    <string name="reminder_alert">நினைவூட்டல்!</string>
+    <string name="stop">நிறுத்து</string>
+    <string name="snooze">5 நிமிடம் பின்னர்</string>
+    
+    <!-- Offset Labels -->
+    <string name="at_time">நேரத்தில்</string>
+    <string name="minutes_5_before">5 நிமிடங்கள் முன்பு</string>
+    <string name="minutes_15_before">15 நிமிடங்கள் முன்பு</string>
+    <string name="minutes_30_before">30 நிமிடங்கள் முன்பு</string>
+    <string name="hour_1_before">1 மணி நேரம் முன்பு</string>
+    <string name="hours_2_before">2 மணி நேரம் முன்பு</string>
+    <string name="day_1_before">1 நாள் முன்பு</string>
+    <string name="days_2_before">2 நாட்கள் முன்பு</string>
+    <string name="week_1_before">1 வாரம் முன்பு</string>
+    
+    <!-- Repeat Labels -->
+    <string name="repeat_none">ஒரு முறை மட்டும்</string>
+    <string name="repeat_daily">தினமும்</string>
+    <string name="repeat_weekly">வாரந்தோறும்</string>
+    <string name="repeat_monthly">மாதந்தோறும்</string>
+    
+    <!-- Messages -->
+    <string name="reminder_added">நினைவூட்டல் சேர்க்கப்பட்டது</string>
+    <string name="reminder_updated">நினைவூட்டல் புதுப்பிக்கப்பட்டது</string>
+    <string name="reminder_deleted">நினைவூட்டல் நீக்கப்பட்டது</string>
+    <string name="error_title_required">தலைப்பு தேவை</string>
+    <string name="error_description_required">விவரம் தேவை</string>
+    <string name="error_future_time_required">அலாரம் நேரம் எதிர்காலத்தில் இருக்க வேண்டும்</string>
+    
+    <!-- Permissions -->
+    <string name="permission_notification_denied">அறிவிப்பு அனுமதி இல்லாமல் நினைவூட்டல்கள் காட்டப்படாது</string>
+    <string name="permission_alarm_title">அலாரம் அனுமதி தேவை</string>
+    <string name="permission_alarm_message">நினைவூட்டல்களைச் சரியான நேரத்தில் அனுப்ப, தயவுசெய்து அலாரம் அனுமதி வழங்கவும்</string>
+    <string name="go_to_settings">அமைப்புகளுக்குச் செல்</string>
+    <string name="later">பின்னர்</string>
+    
+    <!-- Delete Confirmation -->
+    <string name="delete_reminder_title">நினைவூட்டலை நீக்கு</string>
+    <string name="delete_reminder_message">இந்த நினைவூட்டலை நீக்க விரும்புகிறீர்களா?</string>
+    
+    <!-- Content Descriptions -->
+    <string name="cd_add_reminder">புதிய நினைவூட்டல் சேர்</string>
+    <string name="cd_delete_reminder">நினைவூட்டலை நீக்கு</string>
+    <string name="cd_toggle_reminder">நினைவூட்டலை இயக்கு/நிறுத்து</string>
+    <string name="cd_alarm_icon">அலாரம் ஐகான்</string>
+    <!-- Medicine Settings -->
+    <string name="medicine_reminder">மருந்து நினைவூட்டல்</string>
+    <string name="med_preset_label">மருந்து எடுக்கும் நேரம்</string>
+    <string name="med_preset_morning">காலை</string>
+    <string name="med_preset_afternoon">மதியம்</string>
+    <string name="med_preset_night">இரவு</string>
+    <string name="med_before_food">சாப்பாட்டுக்கு முன்</string>
+    <string name="med_after_food">சாப்பாட்டுக்கு பின்</string>
+    
+    <string name="speech_speed_label">பேசும் வேகம்</string>
+    <string name="speed_normal">சாதாரண வேகம்</string>
+    <string name="speed_slow">மெதுவான வேகம் (முதியவர்களுக்கு)</string>
+    
+    <string name="emergency_contact">அவசர அழைப்பு</string>
+    <string name="call_son">மகனை அழைக்க</string>
+    <string name="call_caretaker">உதவியாளரை அழைக்க</string>
+    <string name="set_emergency_contact_title">அவசர எண்ணை அமைக்கவும்</string>
+    <string name="set_emergency_contact_message">அவசர காலத்திற்கு மகனின் அல்லது உதவியாளரின் தொலைபேசி எண்ணை இங்கே உள்ளிடவும்.</string>
+    
+    <string name="history">மருந்து வரலாறு</string>
+    <string name="taken">எடுக்கப்பட்டது</string>
+    <string name="missed">தவறியது</string>
+    <string name="missed_summary">இன்று நீங்கள் %d மருந்துகளைத் தவறிவிட்டீர்கள்</string>
+    <string name="press_ok_after_taking">மருந்து எடுத்த பிறகு "சரி" என்பதை அழுத்துங்கள்</string>
+    
+    <!-- New Features -->
+    <string name="confirm_after_taking">எடுத்துக்கொண்டேன் என்பதை உறுதிப்படுத்தவும்</string>
+    <string name="confirm_after_taking_desc">"எடுத்துக்கொண்டேன்" என்று சொல்லும் வரை மீண்டும் ஒலிக்கும்</string>
+    <string name="notify_family">தவறவிட்டால் குடும்பத்திற்கு அறிவிக்கவும்</string>
+    <string name="notify_family_desc">எடுக்கத் தவறினால் மகனுக்கோ அல்லது குடும்பத்தினருக்கோ அறிவிக்கப்படும்</string>
+    <string name="slow_voice_mode">🐢 மெதுவான மற்றும் தெளிவான குரல்</string>
+    <string name="simple_timing_mode">⏰ எளிய நேர முறை</string>
+    <string name="today_summary_title">📋 இன்றைய சுருக்கம்</string>
+    <string name="one_tap_emergency_title">📞 அவசர கால அழைப்பு</string>
+    <string name="taken_status">எடுத்துக்கொண்டேன் ✅</string>
+    <string name="missed_status">தவறவிட்டது ❌</string>
+    <string name="btn_taken">எடுத்துக்கொண்டேன்</string>
+</resources>
